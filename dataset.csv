@@ -1,0 +1,17 @@
+text,sentiment
+i love this product,positive
+amazing quality,positive
+very good sevices,positive
+wonderful thing,positive
+fantastic product,positive
+really nice,positive
+very awful,negative
+really bad,negative
+worse product,negative
+i hate this product,negative
+poor service,negative
+terrible service,negative
+it is okay,neutral
+not bad,neutral
+just fine,neutral
+neither bad nor good,neutral

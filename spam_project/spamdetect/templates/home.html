@@ -1,0 +1,29 @@
+{% load static %}
+<!doctype>
+<html>
+    <head>
+    <title>home</title>
+    <link rel="stylesheet" href="{% static 'css/style.css'%}">
+    </head>
+    <body>
+        
+        <div class="hed">
+
+        <h2>Sentiment Analysis</h2>
+        </div>
+        <form method="POST">
+            {% csrf_token %}
+            <div class="sub">
+                <label for="msg">Write Anything:</label><br></br>
+                <textarea rows="5" cols="50" name="review" ></textarea>
+                <button type="submit">detect</button>
+           
+            </div>
+        </form>
+        {% if result %}
+        <div class="h">
+        <h2>Result:{{result}}</h2>
+        </div>
+        {% endif %}
+    </body>
+</html>
